@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academics - Soni International School</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+      background: #fdfdfd;
+      color: #333;
+    }
+    header {
+      background: url('academics-banner.jpg') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+    }
+    header p {
+      font-size: 1.2rem;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.4);
+    }
+    .container {
+      width: 85%;
+      margin: auto;
+      padding: 40px 0;
+    }
+    .section {
+      margin-bottom: 60px;
+    }
+    .section h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #004080;
+      position: relative;
+    }
+    .section h2::after {
+      content: "";
+      width: 80px;
+      height: 3px;
+      background: #004080;
+      display: block;
+      margin: 10px auto;
+    }
+    .section p {
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+      font-size: 1.1rem;
+    }
+    .academic-structure {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+    .box {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+      text-align: center;
+    }
+    .box:hover {
+      transform: translateY(-8px);
+    }
+    .box h3 {
+      color: #0056a6;
+      margin-bottom: 15px;
+    }
+    .results {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      margin-top: 30px;
+    }
+    .result-card {
+      background: #f1f8ff;
+      border-left: 5px solid #0056a6;
+      padding: 20px;
+      border-radius: 8px;
+      width: 300px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    }
+    footer {
+      background: #002b5b;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero Section -->
+  <header>
+    <h1>Academics at Soni International School</h1>
+    <p>Building Knowledge, Skills, and Character for Tomorrow</p>
+  </header>
+
+  <div class="container">
+    <!-- Curriculum Overview -->
+    <div class="section">
+      <h2>Curriculum Overview</h2>
+      <p>Our school follows a balanced curriculum designed to foster intellectual curiosity, creativity, and critical thinking. We integrate modern teaching methodologies with traditional values to ensure holistic growth of every student.</p>
+    </div>
+
+    <!-- Academic Structure -->
+    <div class="section">
+      <h2>Academic Structure</h2>
+      <div class="academic-structure">
+        <div class="box">
+          <h3>Primary (Classes I–V)</h3>
+          <p>Focus on foundational learning, literacy, numeracy, and creative expression.</p>
+        </div>
+        <div class="box">
+          <h3>Middle (Classes VI–VIII)</h3>
+          <p>Strengthening concepts in Science, Math, Languages, and Social Studies with project-based learning.</p>
+        </div>
+        <div class="box">
+          <h3>Secondary (Classes IX–X)</h3>
+          <p>Preparing students for board examinations with conceptual clarity and exam skills.</p>
+        </div>
+        <div class="box">
+          <h3>Senior Secondary (Classes XI–XII)</h3>
+          <p>Offering Science, Commerce, and Humanities streams with career-focused learning.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Teaching Methodology -->
+    <div class="section">
+      <h2>Teaching Methodology</h2>
+      <p>We adopt student-centered learning through smart classrooms, interactive sessions, experiential projects, and regular assessments. Our teachers are trained to inspire curiosity and motivate lifelong learning.</p>
+    </div>
+
+    <!-- Academic Achievements -->
+    <div class="section">
+      <h2>Academic Achievements</h2>
+      <div class="results">
+        <div class="result-card">
+          <h3>100% Board Results</h3>
+          <p>Consistently excellent results in Class X & XII board exams.</p>
+        </div>
+        <div class="result-card">
+          <h3>Merit Scholarships</h3>
+          <p>Our students secure state and national level scholarships every year.</p>
+        </div>
+        <div class="result-card">
+          <h3>Olympiads & Competitions</h3>
+          <p>Winners in Science, Math, and English Olympiads and inter-school quizzes.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Soni International School | Academic Excellence for Every Child</p>
+  </footer>
+</body>
+</html>
